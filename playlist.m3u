@@ -1,10 +1,10 @@
 #EXTM3U
 # 📺 ПЛЕЙЛИСТ ДЛЯ LG TV
-# 📅 Обновлено: 06.12.2026 23:49:50
-# 📊 Всего: 48
+# 📅 Обновлено: 07.12.2026 05:46:19
+# 📊 Всего: 49
 
 # ==========================================
-#  📁 🎬 ФИЛЬМЫ (20)
+#  📁 🎬 ФИЛЬМЫ (21)
 # ==========================================
 
 #EXTINF:-1 tvg-id="AmediaHit.ru@SD",Amedia Hit
@@ -41,6 +41,8 @@ https://stream8.cinerama.uz/1058/tracks-v1a1/mono.m3u8
 https://fs.uplink.kz/viju_tv1000_russkoe/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="vijuHistory.ru@SD",viju History
 http://178.124.179.122:8080/HistoryHD/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAHistoryMovies.ru@HD",ANTENNA History Movies
+https://live.antenna-tv.com/istoriya/index.m3u8
 #EXTINF:-1 tvg-id="vijuPlusMegahit.ru@HD",viju+ Megahit
 http://stream.mcquack.net/200/index.m3u8
 #EXTINF:-1 tvg-id="vijuPlusPremiere.ru@HD",viju+ Premiere
