@@ -1,10 +1,10 @@
 #EXTM3U
 # 📺 ПЛЕЙЛИСТ ДЛЯ LG TV
-# 📅 Обновлено: 12.12.2026 09:03:59
-# 📊 Всего: 39
+# 📅 Обновлено: 13.12.2026 03:44:39
+# 📊 Всего: 40
 
 # ==========================================
-#  📁 🎬 ФИЛЬМЫ (16)
+#  📁 🎬 ФИЛЬМЫ (17)
 # ==========================================
 
 #EXTINF:-1 tvg-id="AmediaHit.ru@SD",Amedia Hit
@@ -17,6 +17,8 @@ http://31.148.48.15/Amedia_Premium_HD/index.m3u8
 http://176.118.197.101/MirSeriala/index.m3u8
 #EXTINF:-1 tvg-id="VelvetMentovskiyeSerialy.ru@HD",Velvet. Mentovskiye Serialy
 https://cdn.rostelekom-tv.xyz/live/tWQ0ge9rspBQhRst.m3u8
+#EXTINF:-1 tvg-id="Smotrim100Serial.ru@SD",Smotrim 100% Serial
+https://stream.smotrim.ru/hls3/fasttv10/playlist_1.m3u8
 #EXTINF:-1 tvg-id="VelvetSeriesHits.ru@HD" tvg-logo="https://antiabuse-container.b-cdn.net/serialyhity.png" group-title="Comedy;Family;Series",Velvet. Series Hits
 https://cdn.rostelekom-tv.xyz/live/DeWr3Sgw1Aj2lJd0.m3u8
 #EXTINF:-1 tvg-id="VelvetWorldSeries.ru@HD" tvg-logo="https://antiabuse-container.b-cdn.net/mirseriallogo.png" group-title="Comedy;Family;Series",Velvet. World Series
