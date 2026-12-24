@@ -1,18 +1,12 @@
 #EXTM3U
 # 📺 ПЛЕЙЛИСТ ДЛЯ LG TV
-# 📅 Обновлено: 24.12.2026 13:04:55
-# 📊 Всего: 39
+# 📅 Обновлено: 24.12.2026 22:25:24
+# 📊 Всего: 35
 
 # ==========================================
-#  📁 🎬 ФИЛЬМЫ (17)
+#  📁 🎬 ФИЛЬМЫ (15)
 # ==========================================
 
-#EXTINF:-1 tvg-id="AmediaHit.ru@SD",Amedia Hit
-http://flussonic.linkintel.ru/amedia-hit/index.m3u8
-#EXTINF:-1 tvg-id="AmediaHit.ru@SD" tvg-logo="https://i.imgur.com/a8ZBGBw.png" group-title="Movies;Series",Amedia Hit
-http://31.148.48.15/Amedia_HIT_HD/index.m3u8
-#EXTINF:-1 tvg-id="AmediaPremium.ru@SD" tvg-logo="https://i.imgur.com/UUjehw9.png" group-title="Movies;Series",Amedia Premium
-http://31.148.48.15/Amedia_Premium_HD/index.m3u8
 #EXTINF:-1 tvg-id="MirSeriala.ru@SD",Mir Seriala
 http://176.118.197.101/MirSeriala/index.m3u8
 #EXTINF:-1 tvg-id="VelvetMentovskiyeSerialy.ru@HD",Velvet. Mentovskiye Serialy
@@ -33,21 +27,21 @@ http://185.121.1.163:8083/TV1000/index.m3u8
 http://185.121.1.163:8083/TV1000RusskoeKino/index.m3u8
 #EXTINF:-1 tvg-id="vijuTV1000action.ru@HD",viju TV1000 action
 http://edge02.cdn.omxx.net/live/ru/ru/unit/tv1000_action_hd/index.m3u8
-#EXTINF:-1 tvg-id="vijuHistory.ru@SD",viju History
-http://178.124.179.122:8080/HistoryHD/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNAHistoryMovies.ru@HD",ANTENNA History Movies
-https://live.antenna-tv.com/istoriya/index.m3u8
 #EXTINF:-1 tvg-id="Muzhskoekino.ru@SD",Muzhskoe kino
 http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAHistoryMovies.ru@HD",ANTENNA History Movies
+https://live.antenna-tv.com/istoriya/index.m3u8
+#EXTINF:-1 tvg-id="AmediaHit.ru@SD" tvg-logo="https://i.imgur.com/a8ZBGBw.png" group-title="Movies;Series",Amedia Hit
+http://31.148.48.15/Amedia_HIT_HD/index.m3u8
+#EXTINF:-1 tvg-id="AmediaPremium.ru@SD" tvg-logo="https://i.imgur.com/UUjehw9.png" group-title="Movies;Series",Amedia Premium
+http://31.148.48.15/Amedia_Premium_HD/index.m3u8
 #EXTINF:-1 tvg-id="CityEdenKinoSemya.ru@HD" tvg-logo="https://i.imgur.com/YoWOZMx.png" group-title="Movies",City Eden KinoSemya
 https://v2.catcast.tv/content/38128/index.m3u8
 
 # ==========================================
-#  📁 🇷🇺 РОССИЯ (22)
+#  📁 🇷🇺 РОССИЯ (20)
 # ==========================================
 
-#EXTINF:-1 tvg-id="Russia1.ru@SD",Russia-1
-http://31.148.5.241/kanal_2/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru@Plus1",Russia-1 +1
 https://stream.smotrim.ru/hls2/russia1_plus1/playlist_5.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru@Plus2",Russia-1 +2
@@ -80,8 +74,6 @@ https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8
 http://176.118.197.101/START_AIR/index.m3u8
 #EXTINF:-1 tvg-id="Zvezda.ru@SD",Zvezda
 http://51.158.144.33:2021/zvezda/index.m3u8
-#EXTINF:-1 tvg-id="Zvezda.ru@SD",Zvezda
-http://31.148.5.241/kanal_17/index.m3u8
 #EXTINF:-1 tvg-id="Zvezda.ru@HD",Zvezda
 https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist.m3u8
 #EXTINF:-1 tvg-id="StartTriumf.ru@SD" tvg-logo="https://i.imgur.com/L9jTieL.png" group-title="Sports",Start Triumf
